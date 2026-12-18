@@ -18,7 +18,7 @@ public final class SingletonIterator<T extends @Nullable Object>
     public SingletonIterator(@Nullable T singleton) {
         this.singleton = singleton;
         hasNext = true;
-        hasPrevious = true;
+        hasPrevious = false;
     }
 
     @Override
